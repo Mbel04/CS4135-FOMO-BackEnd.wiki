@@ -111,7 +111,7 @@ This will handle when a admin confirms a users identity
 * POST /api/v1/admin/users/{userId}/unverify \
 This will handle when an admin needs to unverify a user 
 ## Messaging
-###Direct Messages
+### Direct Messages
 * POST /api/v1/conversations/direct/{userId} (JWT)
 This will handle creating a message thread with a specific user \
 Note: If either user has blocked the other we must return a 403 Forbidden

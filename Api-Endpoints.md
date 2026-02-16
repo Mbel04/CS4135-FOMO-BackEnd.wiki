@@ -154,7 +154,7 @@ Example request body: \
 `  "groupId": "group1",`\
 `  "memberIds": ["uuid1","uuid2","uuid3","uuid4"]`\
 `  "taggedUserIds": ["uuid3"]`\
-`  "sharedPostId": ""\
+`  "sharedPostId": "",`\
 `  "message_content": "Yes I agree with " + {taggedUserIds[0]}`\
 `}` \
 * POST /api/v1/groupchats/{groupId}/members/add/{userid} (JWT) \

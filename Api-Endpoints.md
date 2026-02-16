@@ -19,7 +19,7 @@ Example request body: \
 `{`\
 `   "username": "michael.beletsky",`\
 `   "bio": "Studys at University of Limerick"`\
-`}` \
+`}` 
 ## Posts
 Purpose: Everything that interacts with posts belongs here.
 ### Basic Post Management
@@ -176,7 +176,7 @@ Example request body: \
 `  "groupId": "group1",`\
 `  "old_name": "CS4134 Project",`\
 `  "new_name": "CS4135 Project"`
-`}` \
+`}` 
 ## Notifications
 Notifications will be triggered automatically by backend events
 * GET /api/v1/notifications (JWT) \

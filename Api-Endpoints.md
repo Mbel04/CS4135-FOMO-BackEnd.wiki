@@ -129,7 +129,7 @@ Example request body: \
 `{`\
 `   "Sent_to_userId": "uuid2",`\
 `   "taggedUserIds": ["uuid2"],`\
-`   "sharedPostId": "postId1"\
+`   "sharedPostId": "postId1",`\
 `   "message_content": {sharedPostId} + "Look at this!" + {taggedUserIds[0]}`\
 `}` \
 Note: If there is no messages between the 2 users we must call the endpoint mentioned earlier (POST /api/v1/conversations/direct/{userId})

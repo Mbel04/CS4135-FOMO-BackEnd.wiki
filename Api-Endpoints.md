@@ -17,7 +17,7 @@ Returns the currently logged-in user (based on JWT).
 Updates the logged-in user’s profile details. \
 Example request body: \
 `{`\
-`   "username": "michael.beletsky",\`
+`   "username": "michael.beletsky",`\
 `   "bio": "Studys at University of Limerick"`\
 `}` \
 ## Posts

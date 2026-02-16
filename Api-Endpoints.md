@@ -14,8 +14,12 @@ Verifies credentials and returns a JWT token for accessing protected endpoints.
 * GET /api/v1/users/me \
 Returns the currently logged-in user (based on JWT).
 * PUT /api/v1/users/me \
-Updates the logged-in user’s profile details (e.g., display name, bio, avatar URL).
-
+Updates the logged-in user’s profile details. \
+Example request body: \
+`{`\
+`   "username": "michael.beletsky",\`
+`   "bio": "Studys at University of Limerick"`\
+`}` \
 ## Posts
 Purpose: Everything that interacts with posts belongs here.
 ### Basic Post Management
